@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/grokify/mogo v0.75.0
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	golang.ngrok.com/ngrok v1.13.0
 	golang.org/x/mod v0.43.0
 	gopkg.in/yaml.v3 v3.0.1
